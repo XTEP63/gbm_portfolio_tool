@@ -1,0 +1,38 @@
+# ==============================
+# GBM Portfolio USA Tracker
+# ==============================
+portfolio_id: gbm_usa
+base_currency: USD
+report_currency: MXN   # USD or MXN (FX auto)
+dropzone_dir: ./dropzone
+data_dir: ./data
+templates_dir: ./templates
+inputs_dir: ./inputs
+
+# Filename expected: GBM_yyyy_MM_dd.xlsx
+filename_date_regex: 'GBM_(\d{4})_(\d{2})_(\d{2})'
+
+# Grouping (for "core" vs "sandbox"). You can edit later.
+ticker_groups:
+  core: [SPY, VOO, QQQ, VT, XLF, XLV]
+  sandbox: [DT, NU]   # example: keep sandbox between 5% and 10% total weight
+
+sandbox_weight_min: 0.05
+sandbox_weight_max: 0.10
+
+# Focus tickers you always want highlighted in report
+focus_tickers: [SPY, QQQ]
+
+# FX provider config (Frankfurter API is free + no key)
+fx:
+  provider: frankfurter
+  base_url: "https://api.frankfurter.dev/v1"
+  from: USD
+  to: MXN
+  # If FX fails, you can force a manual rate here (null means "don't override")
+  manual_rate: 18.00
+
+# Output formats: parquet preferred, csv fallback if parquet engine missing
+output:
+  prefer_parquet: true
+  also_write_csv: true

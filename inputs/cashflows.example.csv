@@ -1,0 +1,4 @@
+date,type,amount,currency,notes
+2025-12-01,deposit,300.00,USD,Initial deposit
+2025-12-14,deposit,350.00,USD,Monthly contribution
+2026-01-10,withdrawal,100.00,USD,Cash out

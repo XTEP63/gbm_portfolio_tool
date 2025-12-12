@@ -1,0 +1,48 @@
+# =========================
+# Python / build artifacts
+# =========================
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+*.egg-info/
+build/
+dist/
+pip-wheel-metadata/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Envs
+.venv/
+venv/
+ENV/
+env/
+*.env
+
+# IDEs / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# =========================
+# Private portfolio data
+# =========================
+# Raw + processed data (PRIVATE)
+data/
+dropzone/
+
+# Personal inputs (PRIVATE) - keep examples versioned
+inputs/cashflows.csv
+inputs/targets.yml
+
+# Local configs (PRIVATE)
+config.local.yml
+config_offline.local.yml
+
+# Logs
+*.log
+
+# Notebooks (optional)
+.ipynb_checkpoints/

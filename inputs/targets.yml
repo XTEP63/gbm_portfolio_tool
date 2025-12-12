@@ -1,0 +1,17 @@
+# Optional allocation targets (weights sum to 1.0)
+targets:
+  SPY: 0.35
+  VOO: 0.20
+  QQQ: 0.15
+  VT: 0.15
+  XLF: 0.10
+  XLV: 0.05
+
+# Optional per-ticker bands
+bands:
+  default:
+    min: 0.00
+    max: 0.50
+  sandbox:
+    min: 0.00
+    max: 0.05

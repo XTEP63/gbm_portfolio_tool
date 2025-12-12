@@ -1,0 +1,22 @@
+# Allocation objetivo (weights deben sumar ~1.0)
+targets:
+  VOO: 0.35
+  QQQ: 0.20
+  VT: 0.20
+  XLV: 0.15
+  XLF: 0.10
+
+# Tickers que consideras "sandbox" (apuestas/controladas)
+# La herramienta puede marcar warning si el sandbox se pasa de tu rango (config.yml).
+sandbox:
+  - TSLA
+  - NVDA
+
+# Bandas opcionales (por ahora se usan para warnings; roadmap: rebalance suggestions)
+bands:
+  default:
+    min: 0.00
+    max: 0.50
+  sandbox:
+    min: 0.00
+    max: 0.10

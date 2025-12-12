@@ -1,0 +1,381 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portfolio Report - gbm_usa - 2025-12-08</title>
+  <style>
+    :root { --bg:#0b0f14; --card:#111826; --text:#e5e7eb; --muted:#9ca3af; --good:#10b981; --bad:#ef4444; --warn:#f59e0b; --line:#1f2937; }
+    body{ margin:0; background:var(--bg); color:var(--text); font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial; }
+    .wrap{ max-width:1100px; margin:0 auto; padding:24px; }
+    h1{ margin:0 0 6px; font-size:22px; }
+    .sub{ color:var(--muted); margin:0 0 18px; }
+    .grid{ display:grid; gap:12px; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .card{ background:var(--card); border:1px solid var(--line); border-radius:14px; padding:14px; }
+    .kpi-label{ font-size:12px; color:var(--muted); margin-bottom:6px; }
+    .kpi-value{ font-size:18px; font-weight:700; }
+    .kpi-sub{ font-size:12px; color:var(--muted); margin-top:4px; }
+    .section{ margin-top:18px; }
+    .section h2{ font-size:16px; margin:0 0 10px; }
+    table{ width:100%; border-collapse:collapse; }
+    th,td{ border-bottom:1px solid var(--line); padding:10px 8px; font-size:13px; text-align:left; }
+    th{ color:var(--muted); font-weight:600; }
+    .pill{ display:inline-block; padding:2px 8px; border-radius:999px; font-size:12px; border:1px solid var(--line); color:var(--muted); }
+    .pos{ color:var(--good); font-weight:600; }
+    .neg{ color:var(--bad); font-weight:600; }
+    .warn{ color:var(--warn); font-weight:600; }
+    .mono{ font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono","Courier New", monospace; }
+    @media (max-width: 900px){ .grid{ grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Portfolio Report <span class="pill mono">gbm_usa</span></h1>
+    <p class="sub">As of <span class="mono">2025-12-08</span> · FX USD→MXN: <span class="mono">18.1879</span></p>
+
+    <div class="grid">
+      <div class="card">
+        <div class="kpi-label">Total value (USD)</div>
+        <div class="kpi-value mono">$214.43</div>
+        <div class="kpi-sub">Cash: $0.01 · Equity: $214.42</div>
+      </div>
+      <div class="card">
+        <div class="kpi-label">Total value (MXN)</div>
+        <div class="kpi-value mono">MXN 3,900.03</div>
+        <div class="kpi-sub">Converted at USD→MXN</div>
+      </div>
+      <div class="card">
+        <div class="kpi-label">Daily P&amp;L (USD)</div>
+        <div class="kpi-value mono neg">
+          —
+        </div>
+        <div class="kpi-sub">Daily return: —</div>
+      </div>
+      <div class="card">
+        <div class="kpi-label">Total P&amp;L vs contributed (USD)</div>
+        <div class="kpi-value mono neg">$-2.05</div>
+        <div class="kpi-sub">Contributed: $216.48</div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>Checks</h2>
+      <div class="card">
+        <div class="kpi-label">Sandbox weight</div>
+        <div class="kpi-value mono">11.60%</div>
+        <div class="kpi-sub">Target range: 5.00% – 10.00%</div>
+        
+          <div style="margin-top:10px;">
+            
+              <div class="warn">• Sandbox weight 11.60% above max 10.00%.</div>
+            
+          </div>
+        
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>Top allocations (excluding cash)</h2>
+      <div class="card">
+        <table>
+          <thead><tr><th>Ticker</th><th>Market value (USD)</th><th>Weight</th></tr></thead>
+          <tbody>
+            
+              <tr>
+                <td class="mono">SPY</td>
+                <td class="mono">$63.69</td>
+                <td class="mono">29.70%</td>
+              </tr>
+            
+              <tr>
+                <td class="mono">VT</td>
+                <td class="mono">$31.87</td>
+                <td class="mono">14.86%</td>
+              </tr>
+            
+              <tr>
+                <td class="mono">VOO</td>
+                <td class="mono">$31.80</td>
+                <td class="mono">14.83%</td>
+              </tr>
+            
+              <tr>
+                <td class="mono">QQQ</td>
+                <td class="mono">$20.89</td>
+                <td class="mono">9.74%</td>
+              </tr>
+            
+              <tr>
+                <td class="mono">XLF</td>
+                <td class="mono">$20.87</td>
+                <td class="mono">9.73%</td>
+              </tr>
+            
+              <tr>
+                <td class="mono">XLV</td>
+                <td class="mono">$20.41</td>
+                <td class="mono">9.52%</td>
+              </tr>
+            
+              <tr>
+                <td class="mono">DT</td>
+                <td class="mono">$12.79</td>
+                <td class="mono">5.96%</td>
+              </tr>
+            
+              <tr>
+                <td class="mono">NU</td>
+                <td class="mono">$12.09</td>
+                <td class="mono">5.64%</td>
+              </tr>
+            
+              <tr>
+                <td class="mono">EFECTIVO</td>
+                <td class="mono">$0.01</td>
+                <td class="mono">0.00%</td>
+              </tr>
+            
+              <tr>
+                <td class="mono">LIQUIDEZ</td>
+                <td class="mono">$0.00</td>
+                <td class="mono">0.00%</td>
+              </tr>
+            
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>Positions</h2>
+      <div class="card">
+        <table>
+          <thead>
+            <tr>
+              <th>Ticker</th>
+              <th>Qty</th>
+              <th>Avg cost</th>
+              <th>Price</th>
+              <th>Market value</th>
+              <th>Weight</th>
+              <th>Unrealized P&amp;L</th>
+              <th>Day %</th>
+            </tr>
+          </thead>
+          <tbody>
+            
+              <tr>
+                <td class="mono">SPY</td>
+                <td class="mono">0.09339</td>
+                <td class="mono">$684.44</td>
+                <td class="mono">$681.99</td>
+                <td class="mono">$63.69</td>
+                <td class="mono">29.70%</td>
+                <td class="mono neg">$-0.23</td>
+                <td class="mono neg">-0.54%</td>
+              </tr>
+            
+              <tr>
+                <td class="mono">VT</td>
+                <td class="mono">0.226145</td>
+                <td class="mono">$141.15</td>
+                <td class="mono">$140.91</td>
+                <td class="mono">$31.87</td>
+                <td class="mono">14.86%</td>
+                <td class="mono neg">$-0.05</td>
+                <td class="mono neg">-0.45%</td>
+              </tr>
+            
+              <tr>
+                <td class="mono">VOO</td>
+                <td class="mono">0.050701</td>
+                <td class="mono">$629.57</td>
+                <td class="mono">$627.12</td>
+                <td class="mono">$31.80</td>
+                <td class="mono">14.83%</td>
+                <td class="mono neg">$-0.12</td>
+                <td class="mono neg">-0.53%</td>
+              </tr>
+            
+              <tr>
+                <td class="mono">QQQ</td>
+                <td class="mono">0.03357</td>
+                <td class="mono">$623.77</td>
+                <td class="mono">$622.17</td>
+                <td class="mono">$20.89</td>
+                <td class="mono">9.74%</td>
+                <td class="mono neg">$-0.05</td>
+                <td class="mono neg">-0.53%</td>
+              </tr>
+            
+              <tr>
+                <td class="mono">XLF</td>
+                <td class="mono">0.391045</td>
+                <td class="mono">$53.55</td>
+                <td class="mono">$53.36</td>
+                <td class="mono">$20.87</td>
+                <td class="mono">9.73%</td>
+                <td class="mono neg">$-0.07</td>
+                <td class="mono neg">-0.60%</td>
+              </tr>
+            
+              <tr>
+                <td class="mono">XLV</td>
+                <td class="mono">0.134793</td>
+                <td class="mono">$155.35</td>
+                <td class="mono">$151.45</td>
+                <td class="mono">$20.41</td>
+                <td class="mono">9.52%</td>
+                <td class="mono neg">$-0.53</td>
+                <td class="mono neg">-1.18%</td>
+              </tr>
+            
+              <tr>
+                <td class="mono">DT</td>
+                <td class="mono">0.286044</td>
+                <td class="mono">$44.40</td>
+                <td class="mono">$44.72</td>
+                <td class="mono">$12.79</td>
+                <td class="mono">5.96%</td>
+                <td class="mono pos">$0.09</td>
+                <td class="mono pos">0.61%</td>
+              </tr>
+            
+              <tr>
+                <td class="mono">NU</td>
+                <td class="mono">0.727271</td>
+                <td class="mono">$17.45</td>
+                <td class="mono">$16.62</td>
+                <td class="mono">$12.09</td>
+                <td class="mono">5.64%</td>
+                <td class="mono neg">$-0.60</td>
+                <td class="mono neg">-0.48%</td>
+              </tr>
+            
+              <tr>
+                <td class="mono">EFECTIVO</td>
+                <td class="mono">—</td>
+                <td class="mono">—</td>
+                <td class="mono">—</td>
+                <td class="mono">$0.01</td>
+                <td class="mono">0.00%</td>
+                <td class="mono neg">—</td>
+                <td class="mono neg">—</td>
+              </tr>
+            
+              <tr>
+                <td class="mono">CASH</td>
+                <td class="mono">—</td>
+                <td class="mono">—</td>
+                <td class="mono">—</td>
+                <td class="mono">$0.01</td>
+                <td class="mono">0.00%</td>
+                <td class="mono neg">—</td>
+                <td class="mono neg">—</td>
+              </tr>
+            
+              <tr>
+                <td class="mono">LIQUIDEZ</td>
+                <td class="mono">—</td>
+                <td class="mono">—</td>
+                <td class="mono">—</td>
+                <td class="mono">—</td>
+                <td class="mono">0.00%</td>
+                <td class="mono neg">—</td>
+                <td class="mono neg">—</td>
+              </tr>
+            
+              <tr>
+                <td class="mono">EMISORA/FONDO</td>
+                <td class="mono">—</td>
+                <td class="mono">—</td>
+                <td class="mono">—</td>
+                <td class="mono">—</td>
+                <td class="mono">0.00%</td>
+                <td class="mono neg">—</td>
+                <td class="mono neg">—</td>
+              </tr>
+            
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>Top movers (by daily %)</h2>
+      <div class="card">
+        <table>
+          <thead><tr><th>Ticker</th><th>Day %</th><th>Market value (USD)</th></tr></thead>
+          <tbody>
+            
+              <tr>
+                <td class="mono">DT</td>
+                <td class="mono pos">0.61%</td>
+                <td class="mono">$12.79</td>
+              </tr>
+            
+              <tr>
+                <td class="mono">VT</td>
+                <td class="mono neg">-0.45%</td>
+                <td class="mono">$31.87</td>
+              </tr>
+            
+              <tr>
+                <td class="mono">NU</td>
+                <td class="mono neg">-0.48%</td>
+                <td class="mono">$12.09</td>
+              </tr>
+            
+              <tr>
+                <td class="mono">QQQ</td>
+                <td class="mono neg">-0.53%</td>
+                <td class="mono">$20.89</td>
+              </tr>
+            
+              <tr>
+                <td class="mono">VOO</td>
+                <td class="mono neg">-0.53%</td>
+                <td class="mono">$31.80</td>
+              </tr>
+            
+              <tr>
+                <td class="mono">SPY</td>
+                <td class="mono neg">-0.54%</td>
+                <td class="mono">$63.69</td>
+              </tr>
+            
+              <tr>
+                <td class="mono">XLF</td>
+                <td class="mono neg">-0.60%</td>
+                <td class="mono">$20.87</td>
+              </tr>
+            
+              <tr>
+                <td class="mono">XLV</td>
+                <td class="mono neg">-1.18%</td>
+                <td class="mono">$20.41</td>
+              </tr>
+            
+              <tr>
+                <td class="mono">LIQUIDEZ</td>
+                <td class="mono neg">—</td>
+                <td class="mono">—</td>
+              </tr>
+            
+              <tr>
+                <td class="mono">EMISORA/FONDO</td>
+                <td class="mono neg">—</td>
+                <td class="mono">—</td>
+              </tr>
+            
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <p class="sub" style="margin-top:18px;">
+      Generated by <span class="mono">gbm_portfolio_tool</span>.
+    </p>
+  </div>
+</body>
+</html>

@@ -1,0 +1,2 @@
+as_of_date,portfolio_id,total_value_usd,equity_value_usd,cash_usd,net_flow_usd,contributed_capital_usd,total_pnl_to_date_usd,daily_pnl_usd,daily_return,usd_mxn_rate,total_value_mxn,daily_pnl_mxn,total_pnl_to_date_mxn,sandbox_weight
+2025-12-11,gbm_usa,437.44,437.43,0.01,0.0,435.22,2.2199999999999704,223.01000000000002,1.0400130578743647,20.0,8748.8,4460.200000000001,44.39999999999941,0.05756217995610827
